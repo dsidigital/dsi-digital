@@ -255,12 +255,12 @@
 </head>
 <body class="antialiased overflow-x-hidden">
     <!-- Capsule Navigation -->
-    <div class="fixed top-6 left-0 right-0 z-50 px-6 flex justify-center">
-        <nav id="main-nav" class="max-w-max mx-auto bg-white/70 backdrop-blur-lg border border-slate-200/50 rounded-full py-4 px-10 transition-all duration-300 shadow-sm">
-            <div class="flex items-center justify-center gap-12">
+    <div class="fixed top-6 left-0 right-0 z-[100] px-4 flex justify-center">
+        <nav id="main-nav" class="w-full max-w-max mx-auto bg-white/70 backdrop-blur-lg border border-slate-200/50 rounded-[2rem] py-4 px-6 md:px-10 transition-all duration-300 shadow-sm overflow-hidden">
+            <div class="flex items-center justify-between md:justify-center gap-4 md:gap-12">
                 
                 <a href="index.html" class="flex items-center space-x-3 group cursor-pointer flex-shrink-0">
-                    <span class="text-2xl font-space font-bold tracking-tighter text-anthracite">DSI<span class="inline-block w-2 h-2 ml-0.5 rounded-full bg-electric-blue animate-pulse"></span></span>
+                    <span class="text-xl md:text-2xl font-space font-bold tracking-tighter text-anthracite">DSI<span class="inline-block w-2 h-2 ml-0.5 rounded-full bg-electric-blue animate-pulse"></span></span>
                 </a>
                 
                 <div class="hidden md:flex items-center space-x-8">
@@ -270,14 +270,14 @@
                     <a href="#contact" class="nav-link text-sm font-space font-medium text-slate-600 hover:text-electric-blue" data-i18n="nav-contact">Contact</a>
                 </div>
                 
-                <div class="flex items-center space-x-6 flex-shrink-0">
-                    <div class="hidden sm:flex items-center space-x-2 text-sm font-space font-bold text-slate-400 cursor-pointer">
+                <div class="flex items-center space-x-4 md:space-x-6 flex-shrink-0">
+                    <div class="flex items-center space-x-2 text-xs md:text-sm font-space font-bold text-slate-400 cursor-pointer">
                         <a href="#" class="lang-link text-electric-blue" data-lang="en">EN</a>
                         <span class="text-slate-200">/</span>
                         <a href="#" class="lang-link hover:text-slate-600" data-lang="es">ES</a>
                     </div>
-                    <a href="#contact" class="hidden lg:inline-flex items-center px-6 py-2.5 bg-electric-blue rounded-full text-sm font-space font-semibold text-white hover:bg-anthracite hover:shadow-lg hover:shadow-blue-200 transition-all" data-i18n="nav-cta">
-                        Begin Strategic Assessment
+                    <a href="#contact" class="hidden lg:inline-flex items-center px-6 py-2.5 bg-electric-blue rounded-full text-sm font-space font-semibold text-white hover:bg-anthracite transition-all" data-i18n="nav-cta">
+                        Begin Assessment
                     </a>
                     
                     <button class="md:hidden p-2 text-anthracite" id="mobile-menu-button">
@@ -286,20 +286,20 @@
                 </div>
             </div>
             
-            <div class="hidden md:hidden overflow-hidden transition-all duration-300" id="mobile-menu">
-                <div class="pt-6 pb-4 space-y-4 border-t border-slate-100 mt-4">
-                    <a href="#services" class="block text-base font-space font-medium text-anthracite" data-i18n="nav-expertise">Expertise</a>
-                    <a href="#protocol" class="block text-base font-space font-medium text-anthracite" data-i18n="nav-protocol">Protocol</a>
-                    <a href="#cases" class="block text-base font-space font-medium text-anthracite" data-i18n="nav-cases">Cases</a>
-                    <a href="#contact" class="block text-base font-space font-medium text-anthracite" data-i18n="nav-contact">Contact</a>
-                    <a href="#contact" class="block py-3 text-center bg-electric-blue text-white rounded-full font-bold text-sm" data-i18n="nav-cta">Begin Assessment</a>
+            <div class="hidden md:hidden" id="mobile-menu">
+                <div class="pt-6 pb-4 space-y-4 border-t border-slate-100 mt-4 flex flex-col items-center">
+                    <a href="#services" class="block text-base font-space font-medium text-anthracite py-2" data-i18n="nav-expertise">Expertise</a>
+                    <a href="#protocol" class="block text-base font-space font-medium text-anthracite py-2" data-i18n="nav-protocol">Protocol</a>
+                    <a href="#cases" class="block text-base font-space font-medium text-anthracite py-2" data-i18n="nav-cases">Cases</a>
+                    <a href="#contact" class="block text-base font-space font-medium text-anthracite py-2" data-i18n="nav-contact">Contact</a>
+                    <a href="#contact" class="w-full block py-3 text-center bg-electric-blue text-white rounded-xl font-bold text-sm" data-i18n="nav-cta">Begin Assessment</a>
                 </div>
             </div>
         </nav>
-    </div>    
-    
+    </div>
+
     <!-- Hero Section -->
-    <section class="relative pt-40 pb-32 md:pt-56 md:pb-48 px-6 lg:px-10 min-h-screen flex flex-col justify-center items-center overflow-hidden">
+    <section class="relative pt-40 pb-32 md:pt-56 md:pb-48 px-6 lg:px-10 min-h-screen flex flex-col justify-center items-center w-full overflow-hidden px-4">
         <!-- Animated Data Flow Background -->
         <div class="data-flow-bg">
             <svg viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" class="w-full h-full">
@@ -380,7 +380,7 @@
     </section>
     
     <!-- Proprietary Technology: The Core Engine -->
-    <section id="engine" class="relative py-24 md:py-32 bg-slate-900 overflow-hidden">
+    <section id="engine" class="relative py-24 md:py-32 bg-slate-900 w-full overflow-hidden px-4">
         <!-- Subtle tech pattern -->
         <div class="absolute inset-0 bg-tech-pattern opacity-10"></div>
         
@@ -448,16 +448,20 @@
     </section>
     
     <!-- Strategic Services: High-Impact Cards -->
-    <section id="services" class="relative py-32 md:py-48 px-6 lg:px-10 bg-white">
+    <section id="services" class="relative py-32 md:py-48 px-6 lg:px-10 bg-white w-full overflow-hidden px-4">
         <div class="max-w-7xl mx-auto">
-            <div class="text-center mb-16 reveal">
+            <div class="text-center mb-16 px-4 reveal">
                 <p class="text-xs font-space font-bold text-blue-600 uppercase tracking-[0.3em] mb-6" data-i18n="services-badge">QUÉ HACEMOS</p>
-                <h2 class="font-playfair text-5xl md:text-6xl lg:text-7xl font-bold text-slate-900 tracking-tighter mb-8 whitespace-nowrap" data-i18n="services-title">
+                
+                <h2 class="font-playfair text-3xl sm:text-4xl md:text-6xl lg:text-7xl font-bold text-slate-900 tracking-tighter mb-8 leading-tight" data-i18n="services-title">
                     Datos. Inteligencia. Acción.
                 </h2>
-                <p class="font-space text-lg text-slate-500 max-w-2xl mx-auto leading-relaxed" data-i18n="services-subtitle">Transformamos flujos de información compleja en sistemas de ejecución estratégica.</p>
+                
+                <p class="font-space text-lg text-slate-500 max-w-2xl mx-auto leading-relaxed" data-i18n="services-subtitle">
+                    Transformamos flujos de información compleja en sistemas de ejecución estratégica.
+                </p>
             </div>
-            
+                        
             <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
                 <!-- Web Architecture -->
                 <div class="group reveal flex flex-col bg-white rounded-3xl p-10 md:p-12 border-t-4 border-blue-600 hover:scale-[1.03] hover:shadow-2xl hover:shadow-blue-600/30 transition-all duration-300 ease-out shadow-sm border border-slate-100">
@@ -577,7 +581,7 @@
     </section>
 
     <!-- Technical Authority: IA ENGINE -->
-    <section id="pipeline" class="relative py-32 md:py-48 bg-slate-900 overflow-hidden">
+    <section id="pipeline" class="relative py-32 md:py-48 bg-slate-900 w-full overflow-hidden px-4">
         <!-- Subtle tech pattern -->
         <div class="absolute inset-0 bg-tech-pattern opacity-10"></div>
         
@@ -654,7 +658,7 @@
     </section>
 
     <!-- Contact Section: The Final Call -->
-    <section id="contact" class="relative py-32 md:py-40 md:pb-24 px-6 lg:px-10 bg-slate-50">
+    <section id="contact" class="relative py-32 md:py-40 md:pb-24 px-6 lg:px-10 bg-slate-50 w-full overflow-hidden px-4">
         <div class="max-w-7xl mx-auto">
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
                 <!-- Left: Content -->
@@ -758,7 +762,7 @@
     </section>
 
     <!-- The Minimalist Manifesto -->
-    <section id="manifesto" class="relative py-12 border-t border-slate-100 bg-slate-50 overflow-hidden">
+    <section id="manifesto" class="relative py-12 border-t border-slate-100 bg-slate-50 w-full overflow-hidden px-4.">
         <div class="max-w-7xl mx-auto text-center reveal">
             <div class="w-12 h-px bg-blue-600/30 mx-auto mb-6"></div>
             <blockquote class="font-playfair text-xl md:text-2xl text-slate-400 italic font-light tracking-wide text-center max-w-5xl mx-auto" data-i18n="manifesto-quote">
@@ -768,7 +772,7 @@
     </section>
 
     <!-- Footer -->
-    <footer class="pt-24 pb-12 px-6 lg:px-10 bg-slate-950 text-slate-400 font-space">
+    <footer class="pt-24 pb-12 px-6 lg:px-10 bg-slate-950 text-slate-400 font-space w-full overflow-hidden px-4">
         <div class="max-w-7xl mx-auto">
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-16 mb-20">
                 <!-- Column 1: Brand & Mission -->
@@ -868,7 +872,7 @@
     </div>
 
     <!-- Cookie Consent Banner -->
-    <div id="cookie-banner" class="hidden fixed bottom-0 left-0 right-0 z-[9999] px-4 pb-4 md:px-6 md:pb-6 animate-slide-up">
+    <div id="cookie-banner" class="hidden fixed bottom-0 left-0 right-0 z-[9999] px-4 pb-4 md:px-6 md:pb-6 animate-slide-up w-full overflow-hidden px-4">
         <div class="max-w-7xl mx-auto bg-slate-900/95 backdrop-blur-xl border border-slate-700/50 rounded-2xl shadow-2xl p-6 md:p-8">
             <div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
                 <!-- Content -->
@@ -919,7 +923,7 @@
     </div>
 
     <!-- Cookie Configuration Modal -->
-    <div id="cookie-modal" class="hidden fixed inset-0 z-[10000] flex items-center justify-center p-4 bg-black/80 backdrop-blur-sm">
+    <div id="cookie-modal" class="hidden fixed inset-0 z-[10000] flex items-center justify-center p-4 bg-black/80 backdrop-blur-sm w-full overflow-hidden px-4">
         <div class="bg-slate-900 border border-slate-700 rounded-3xl shadow-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto">
             <!-- Header -->
             <div class="sticky top-0 bg-slate-900 border-b border-slate-700 p-6 md:p-8">
@@ -1021,13 +1025,24 @@
         // Mobile menu toggle
         const mobileMenuButton = document.getElementById('mobile-menu-button');
         const mobileMenu = document.getElementById('mobile-menu');
+        const mainNav = document.getElementById('main-nav');
         
         mobileMenuButton.addEventListener('click', () => {
-            mobileMenu.classList.toggle('hidden');
+            const isHidden = mobileMenu.classList.contains('hidden');
+            
+            if (isHidden) {
+                mobileMenu.classList.remove('hidden');
+                // Cambiamos el redondeado de full a 2xl para que parezca un rectángulo redondeado
+                mainNav.classList.remove('rounded-full');
+                mainNav.classList.add('rounded-2xl');
+            } else {
+                mobileMenu.classList.add('hidden');
+                mainNav.classList.remove('rounded-2xl');
+                mainNav.classList.add('rounded-full');
+            }
         });
 
         // Scroll Behavior: Shrink Navbar
-        const mainNav = document.getElementById('main-nav');
         window.addEventListener('scroll', () => {
             if (window.scrollY > 50) {
                 mainNav.classList.remove('py-4');
