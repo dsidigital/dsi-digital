@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aviso Legal - DSI.</title>
+    <meta name="description" content="Aviso Legal de Data Stream Insights S.L.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <style>
+        body {
+            font-family: 'Space Grotesk', sans-serif;
+            background-color: #FAFAF8;
+            color: #1A1A1A;
+        }
+        
+        .font-playfair {
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .font-space {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FAFAF8;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #1A1A1A;
+            border-radius: 10px;
+        }
+
+        /* Navbar Link Underline Animation */
+        .nav-link {
+            position: relative;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -4px;
+            left: 50%;
+            background-color: #0066FF;
+            transition: all 0.3s ease-in-out;
+            transform: translateX(-50%);
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+    </style>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'bone-white': '#FAFAF8',
+                        'anthracite': '#1A1A1A',
+                        'electric-blue': '#0066FF',
+                        'blue-600': '#0066FF',
+                    },
+                    fontFamily: {
+                        'playfair': ['Playfair Display', 'serif'],
+                        'space': ['Space Grotesk', 'sans-serif'],
+                        'inter': ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="antialiased overflow-x-hidden">
+    <!-- Capsule Navigation -->
+    <div class="fixed top-6 left-0 right-0 z-50 px-6">
+        <nav id="main-nav" class="max-w-7xl mx-auto bg-white/70 backdrop-blur-lg border border-slate-200/50 rounded-full py-4 px-8 transition-all duration-300 shadow-sm">
+            <div class="flex items-center justify-between">
+                <!-- Left: Logo -->
+                <a href="index.html" class="flex items-center space-x-3 group cursor-pointer">
+                    <span class="text-2xl font-space font-bold tracking-tighter text-anthracite">DSI<span class="inline-block w-2 h-2 ml-0.5 rounded-full bg-electric-blue animate-pulse"></span></span>
+                </a>
+                
+                <!-- Center: Navigation Links -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="../index.html#services" class="nav-link text-sm font-space font-medium text-slate-600 hover:text-electric-blue" data-i18n="nav-expertise">Expertise</a>
+                    <a href="../index.html#protocol" class="nav-link text-sm font-space font-medium text-slate-600 hover:text-electric-blue" data-i18n="nav-protocol">Protocol</a>
+                    <a href="../index.html#cases" class="nav-link text-sm font-space font-medium text-slate-600 hover:text-electric-blue" data-i18n="nav-cases">Cases</a>
+                    <a href="../index.html#contact" class="nav-link text-sm font-space font-medium text-slate-600 hover:text-electric-blue" data-i18n="nav-contact">Contact</a>
+                </div>
+                
+                <!-- Right: Language + CTA -->
+                <div class="flex items-center space-x-6">
+                    <div class="hidden sm:flex items-center space-x-2 text-sm font-space font-bold text-slate-400 cursor-pointer">
+                        <a href="#" class="lang-link text-electric-blue" data-lang="en">EN</a>
+                        <span class="text-slate-200">/</span>
+                        <a href="#" class="lang-link hover:text-slate-600" data-lang="es">ES</a>
+                    </div>
+                    <a href="../index.html#contact" class="hidden lg:inline-flex items-center px-6 py-2.5 bg-electric-blue rounded-full text-sm font-space font-semibold text-white hover:bg-anthracite hover:shadow-lg hover:shadow-blue-200 transition-all" data-i18n="nav-cta">
+                        Begin Strategic Assessment
+                    </a>
+                    
+                    <!-- Mobile Menu Button -->
+                    <button class="md:hidden p-2 text-anthracite" id="mobile-menu-button">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div class="hidden md:hidden overflow-hidden transition-all duration-300" id="mobile-menu">
+                <div class="pt-6 pb-4 space-y-4 border-t border-slate-100 mt-4">
+                    <a href="../index.html#services" class="block text-base font-space font-medium text-anthracite" data-i18n="nav-expertise">Expertise</a>
+                    <a href="../index.html#protocol" class="block text-base font-space font-medium text-anthracite" data-i18n="nav-protocol">Protocol</a>
+                    <a href="../index.html#cases" class="block text-base font-space font-medium text-anthracite" data-i18n="nav-cases">Cases</a>
+                    <a href="../index.html#contact" class="block text-base font-space font-medium text-anthracite" data-i18n="nav-contact">Contact</a>
+                    <a href="../index.html#contact" class="block py-3 text-center bg-electric-blue text-white rounded-full font-bold text-sm" data-i18n="nav-cta">Begin Assessment</a>
+                </div>
+            </div>
+        </nav>
+    </div>
+
+    <!-- Main Content -->
+    <main class="relative pt-40 pb-32 px-6 lg:px-10 min-h-screen bg-slate-900">
+        <div class="max-w-4xl mx-auto">
+            <!-- Title -->
+            <h1 class="font-playfair text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-12 tracking-tight" data-i18n="legal-title">
+                AVISO LEGAL
+            </h1>
+            
+            <!-- Content -->
+            <div class="space-y-10 font-space text-gray-300 leading-relaxed">
+                <!-- Introduction -->
+                <div class="space-y-4">
+                    <p class="text-lg" data-i18n="legal-intro">
+                        En cumplimiento del artículo 10 de la Ley 34/2002, de Servicios de la Sociedad de la Información y Comercio Electrónico (LSSI-CE), se informa:
+                    </p>
+                </div>
+
+                <!-- Company Details -->
+                <div class="space-y-4 bg-slate-800/50 p-8 rounded-2xl border border-slate-700">
+                    <h2 class="text-2xl font-bold text-white mb-6" data-i18n="legal-section-1">Datos Identificativos</h2>
+                    <ul class="space-y-3 text-gray-300">
+                        <li class="flex items-start">
+                            <span class="text-electric-blue mr-3">•</span>
+                            <span><strong class="text-white" data-i18n="legal-owner-label">Titular:</strong> <span data-i18n="legal-owner">Data Stream Insights S.L.</span></span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-electric-blue mr-3">•</span>
+                            <span><strong class="text-white" data-i18n="legal-cif-label">CIF:</strong> <span data-i18n="legal-cif">B70697370</span></span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-electric-blue mr-3">•</span>
+                            <span><strong class="text-white" data-i18n="legal-address-label">Domicilio social:</strong> <span data-i18n="legal-address">Calle de Breña 2, 28017 Madrid</span></span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-electric-blue mr-3">•</span>
+                            <span><strong class="text-white" data-i18n="legal-email-label">Correo electrónico:</strong> <a href="mailto:info@dsidigital.es" class="text-electric-blue hover:underline">info@dsidigital.es</a></span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Purpose -->
+                <div class="space-y-4">
+                    <h2 class="text-2xl font-bold text-white" data-i18n="legal-section-2">Objeto del Sitio Web</h2>
+                    <p class="text-lg" data-i18n="legal-purpose">
+                        El presente sitio web tiene como finalidad ofrecer información sobre los servicios de consultoría digital y soluciones tecnológicas prestados por la empresa.
+                    </p>
+                </div>
+
+                <!-- Intellectual Property -->
+                <div class="space-y-4">
+                    <h2 class="text-2xl font-bold text-white" data-i18n="legal-section-3">Propiedad Intelectual e Industrial</h2>
+                    <p class="text-lg" data-i18n="legal-ip">
+                        Todos los contenidos del sitio web (textos, diseños, código, logotipos, imágenes y estructura) son titularidad exclusiva de Data Stream Insights S.L., quedando prohibida su reproducción sin autorización expresa.
+                    </p>
+                </div>
+
+                <!-- Liability -->
+                <div class="space-y-4">
+                    <h2 class="text-2xl font-bold text-white" data-i18n="legal-section-4">Responsabilidad</h2>
+                    <p class="text-lg" data-i18n="legal-liability">
+                        La empresa no se hace responsable del uso indebido de los contenidos ni de los daños derivados del acceso a la web.
+                    </p>
+                </div>
+
+                <!-- Back to Home Button -->
+                <div class="pt-12 flex justify-center">
+                    <a href="index.html" class="inline-flex items-center px-8 py-4 bg-electric-blue text-white font-bold rounded-full hover:bg-white hover:text-anthracite transition-all duration-300 shadow-lg hover:shadow-xl group">
+                        <i data-lucide="arrow-left" class="w-5 h-5 mr-3 group-hover:-translate-x-1 transition-transform"></i>
+                        <span data-i18n="legal-back-button">Volver al Inicio</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="pt-24 pb-12 px-6 lg:px-10 bg-slate-950 text-slate-400 font-space">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-16 mb-20">
+                <!-- Column 1: Brand & Mission -->
+                <div class="space-y-8">
+                    <div class="flex items-center space-x-3">
+                        <span class="text-3xl font-space font-bold tracking-tighter text-white">DSI<span class="inline-block w-2 h-2 ml-0.5 rounded-full bg-blue-600"></span></span>
+                    </div>
+                    <p class="text-sm leading-relaxed max-w-xs" data-i18n="footer-mission">
+                        Ingeniería de datos de alta precisión para la toma de decisiones estratégicas globales.
+                    </p>
+                </div>
+
+                <!-- Column 2: Services -->
+                <div class="space-y-8">
+                    <h4 class="text-white font-bold uppercase tracking-widest text-xs" data-i18n="footer-services">Services</h4>
+                    <ul class="space-y-4">
+                        <li><a href="../index.html#services" class="hover:text-blue-600 hover:translate-x-1 transition-all duration-200 inline-block" data-i18n="s1-title">Web Architecture</a></li>
+                        <li><a href="../index.html#services" class="hover:text-blue-600 hover:translate-x-1 transition-all duration-200 inline-block" data-i18n="s2-title">Workflow Automation</a></li>
+                        <li><a href="../index.html#services" class="hover:text-blue-600 hover:translate-x-1 transition-all duration-200 inline-block" data-i18n="s3-title">AI Agents</a></li>
+                        <li><a href="../index.html#services" class="hover:text-blue-600 hover:translate-x-1 transition-all duration-200 inline-block" data-i18n="nav-expertise">Data Engineering</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Intelligence (Newsletter) -->
+                <div class="space-y-8">
+                    <h4 class="text-white font-bold uppercase tracking-widest text-xs" data-i18n="footer-intelligence">Intelligence</h4>
+                    <div class="space-y-4">
+                        <p class="text-sm text-white font-medium" data-i18n="footer-newsletter-title">Newsletter para Directivos Tech</p>
+                        <form class="flex flex-col space-y-3">
+                            <input type="email" placeholder="Email corporativo" class="bg-slate-900 border-b border-slate-800 py-3 px-0 text-sm focus:outline-none focus:border-blue-600 transition-colors text-white" data-i18n="footer-newsletter-placeholder">
+                            <button type="submit" class="bg-blue-600 text-white py-3 px-6 rounded-md text-sm font-bold hover:bg-blue-700 transition-all" data-i18n="footer-newsletter-button">
+                                Suscribirse
+                            </button>
+                        </form>
+                        <p class="text-[10px] text-slate-500 italic" data-i18n="footer-newsletter-desc">Recibe un análisis técnico de ROI cada mes.</p>
+                    </div>
+                </div>
+
+                <!-- Column 4: Connect -->
+                <div class="space-y-8">
+                    <h4 class="text-white font-bold uppercase tracking-widest text-xs" data-i18n="footer-connect">Connect</h4>
+                    <ul class="space-y-4">
+                        <li>
+                            <a href="https://linkedin.com" target="_blank" class="flex items-center space-x-3 hover:text-blue-600 hover:translate-x-1 transition-all duration-200">
+                                <i data-lucide="linkedin" class="w-4 h-4"></i>
+                                <span class="text-sm">LinkedIn</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="mailto:info@dsidigital.es" class="flex items-center space-x-3 hover:text-blue-600 hover:translate-x-1 transition-all duration-200">
+                                <i data-lucide="mail" class="w-4 h-4"></i>
+                                <span class="text-sm">info@dsidigital.es</span>
+                            </a>
+                        </li>
+                        <li class="flex items-center space-x-3 text-slate-500">
+                            <i data-lucide="map-pin" class="w-4 h-4"></i>
+                            <span class="text-sm" data-i18n="footer-location">Madrid, España (CET)</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Legal Bar -->
+            <div class="pt-8 border-t border-slate-900">
+                <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
+                    <p class="text-xs text-slate-500" data-i18n="footer-copyright">
+                        © 2026 Data Stream Insights S.L. – Todos los derechos reservados | CIF: B70697370 | Calle de Breña 2, 28017 Madrid | <a href="mailto:info@dsidigital.es" class="hover:text-white transition-colors">info@dsidigital.es</a>
+                    </p>
+                </div>
+                <div class="flex flex-col sm:flex-row gap-2 sm:gap-8 text-xs text-gray-400 mt-4">
+                    <a href="aviso-legal.html" class="hover:text-white transition-colors" data-i18n="footer-legal">Aviso Legal</a>
+                    <span class="hidden sm:inline text-gray-600">|</span>
+                    <a href="politica-privacidad.html" class="hover:text-white transition-colors" data-i18n="footer-privacy">Política de Privacidad</a>
+                    <span class="hidden sm:inline text-gray-600">|</span>
+                    <a href="politica-cookies.html" class="hover:text-white transition-colors" data-i18n="footer-cookies">Política de Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Initialize Lucide Icons -->
+    <script>
+        lucide.createIcons();
+        
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Scroll Behavior: Shrink Navbar
+        const mainNav = document.getElementById('main-nav');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                mainNav.classList.remove('py-4');
+                mainNav.classList.add('py-2');
+                mainNav.classList.add('shadow-md');
+            } else {
+                mainNav.classList.remove('py-2');
+                mainNav.classList.add('py-4');
+                mainNav.classList.remove('shadow-md');
+            }
+        });
+
+        // --- Translation Logic ---
+        const translations = {
+            en: {
+                "nav-expertise": "Expertise",
+                "nav-protocol": "Protocol",
+                "nav-cases": "Cases",
+                "nav-contact": "Contact",
+                "nav-cta": "Begin Strategic Assessment",
+                "legal-title": "LEGAL NOTICE",
+                "legal-intro": "In compliance with Article 10 of Law 34/2002, on Services of the Information Society and Electronic Commerce (LSSI-CE), the following information is provided:",
+                "legal-section-1": "Identifying Information",
+                "legal-owner-label": "Owner:",
+                "legal-owner": "Data Stream Insights S.L.",
+                "legal-cif-label": "Tax ID (CIF):",
+                "legal-cif": "B70697370",
+                "legal-address-label": "Registered Office:",
+                "legal-address": "Calle de Breña 2, 28017 Madrid (Spain)",
+                "legal-email-label": "Email:",
+                "legal-section-2": "Purpose of the Website",
+                "legal-purpose": "This website aims to provide information about digital consulting services and technological solutions provided by the company.",
+                "legal-section-3": "Intellectual and Industrial Property",
+                "legal-ip": "All contents of the website (texts, designs, code, logos, images, and structure) are the exclusive property of Data Stream Insights S.L.; their reproduction without express authorization is prohibited.",
+                "legal-section-4": "Liability",
+                "legal-liability": "The company is not responsible for the improper use of contents or damages derived from access to the website.",
+                "legal-back-button": "Back to Home",
+                "footer-mission": "High-precision data engineering for global strategic decision-making.",
+                "footer-services": "Services",
+                "s1-title": "Web Architecture & Digital Platforms",
+                "s2-title": "Data Platforms & Business Intelligence",
+                "s3-title": "Automation & Applied AI",
+                "footer-intelligence": "Intelligence",
+                "footer-newsletter-title": "Tech Executive Newsletter",
+                "footer-newsletter-placeholder": "Corporate email",
+                "footer-newsletter-button": "Subscribe",
+                "footer-newsletter-desc": "Receive a monthly technical ROI analysis.",
+                "footer-connect": "Connect",
+                "footer-location": "Madrid, Spain (CET)",
+                "footer-copyright": "© 2026 Data Stream Insights S.L. – All rights reserved | Tax ID: B70697370 | Calle de Breña 2, 28017 Madrid | info@dsidigital.es",
+                "footer-legal": "Legal Notice",
+                "footer-privacy": "Privacy Policy",
+                "footer-cookies": "Cookies Policy"
+            },
+            es: {
+                "nav-expertise": "Experiencia",
+                "nav-protocol": "Protocolo",
+                "nav-cases": "Casos",
+                "nav-contact": "Contacto",
+                "nav-cta": "Comenzar Evaluación Estratégica",
+                "legal-title": "AVISO LEGAL",
+                "legal-intro": "En cumplimiento del artículo 10 de la Ley 34/2002, de Servicios de la Sociedad de la Información y Comercio Electrónico (LSSI-CE), se informa:",
+                "legal-section-1": "Datos Identificativos",
+                "legal-owner-label": "Titular:",
+                "legal-owner": "Data Stream Insights S.L.",
+                "legal-cif-label": "CIF:",
+                "legal-cif": "B70697370",
+                "legal-address-label": "Domicilio social:",
+                "legal-address": "Calle de Breña 2, 28017 Madrid",
+                "legal-email-label": "Correo electrónico:",
+                "legal-section-2": "Objeto del Sitio Web",
+                "legal-purpose": "El presente sitio web tiene como finalidad ofrecer información sobre los servicios de consultoría digital y soluciones tecnológicas prestados por la empresa.",
+                "legal-section-3": "Propiedad Intelectual e Industrial",
+                "legal-ip": "Todos los contenidos del sitio web (textos, diseños, código, logotipos, imágenes y estructura) son titularidad exclusiva de Data Stream Insights S.L., quedando prohibida su reproducción sin autorización expresa.",
+                "legal-section-4": "Responsabilidad",
+                "legal-liability": "La empresa no se hace responsable del uso indebido de los contenidos ni de los daños derivados del acceso a la web.",
+                "legal-back-button": "Volver al Inicio",
+                "footer-mission": "Ingeniería de datos de alta precisión para la toma de decisiones estratégicas globales.",
+                "footer-services": "Servicios",
+                "s1-title": "Arquitectura Web & Plataformas Digitales",
+                "s2-title": "Plataformas de Datos & Business Intelligence",
+                "s3-title": "Automatización e IA Aplicada",
+                "footer-intelligence": "Inteligencia",
+                "footer-newsletter-title": "Newsletter para Directivos Tech",
+                "footer-newsletter-placeholder": "Email corporativo",
+                "footer-newsletter-button": "Suscribirse",
+                "footer-newsletter-desc": "Reciba un análisis técnico de ROI mensual.",
+                "footer-connect": "Conectar",
+                "footer-location": "Madrid, España (CET)",
+                "footer-copyright": "© 2026 Data Stream Insights S.L. – Todos los derechos reservados | CIF: B70697370 | Calle de Breña 2, 28017 Madrid | info@dsidigital.es",
+                "footer-legal": "Aviso Legal",
+                "footer-privacy": "Política de Privacidad",
+                "footer-cookies": "Política de Cookies"
+            }
+        };
+
+        let currentLang = 'en';
+
+        function setLanguage(lang) {
+            currentLang = lang;
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (translations[lang][key]) {
+                    if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') {
+                        el.placeholder = translations[lang][key];
+                    } else {
+                        el.textContent = translations[lang][key];
+                    }
+                }
+            });
+
+            // Update language switcher styles
+            document.querySelectorAll('.lang-link').forEach(link => {
+                if (link.getAttribute('data-lang') === lang) {
+                    link.classList.add('text-electric-blue');
+                    link.classList.remove('text-slate-400');
+                } else {
+                    link.classList.remove('text-electric-blue');
+                    link.classList.add('text-slate-400');
+                }
+            });
+
+            // Update document title and lang attribute
+            document.documentElement.lang = lang;
+            document.title = lang === 'en' ? 'Legal Notice - DSI.' : 'Aviso Legal - DSI.';
+        }
+
+        document.querySelectorAll('.lang-link').forEach(link => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                setLanguage(link.getAttribute('data-lang'));
+            });
+        });
+
+        // Initialize with default language (EN)
+        setLanguage('en');
+    </script>
+</body>
+</html>
